@@ -1,5 +1,5 @@
 # End-to-End House Price Predictor Project
-### Created by: Souradeep Ghosh
+### Created by: Pranjal Singh
 
 This repository contains an end-to-end machine learning project for predicting house prices. It includes data preprocessing, exploratory data analysis, feature engineering, training and evaluation of multiple regression models, saved model artifacts, and a Streamlit web app for real-time price prediction.
 
